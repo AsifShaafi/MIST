@@ -35,7 +35,7 @@ BANNED_IN_SHIP = ["MIST", "mist", "[INTERNAL]", "detector", "stratum", "wild-fla
 
 START_HERE = """# START HERE — rater packet
 
-Thank you for taking part. This is a paid, short-term labelling study: for each case you are shown a
+Thank you for taking part. This is a short-term labelling study: for each case you are shown a
 short sequence of API requests made against one open-source microservice system, the system's
 response(s), and the durable state observed afterward. Your job is to decide, using ONLY the
 reference material provided in this packet, whether the outcome is a **genuine defect**, a
@@ -45,9 +45,8 @@ provided as the reference.
 
 Work through this packet in this order:
 
-1. **[`01-brief.md`](01-brief.md)** — what the task is, who it's for, timing, and pay.
-2. **[`02-consent.md`](02-consent.md)** — the consent form (your administrator confirms the
-   compensation details before you sign).
+1. **[`01-brief.md`](01-brief.md)** — what the task is, who it's for, and timing.
+2. **[`02-consent.md`](02-consent.md)** — the consent form (read and sign before you begin).
 3. **[`03-rubric.md`](03-rubric.md)** — the labelling rubric (genuine / benign / underspecified) plus
    worked examples. This is the core of the task; read it carefully, more than once.
 4. **[`04-ballot.md`](04-ballot.md)** — the exact fields you record for every case (label, grounding
@@ -56,8 +55,8 @@ Work through this packet in this order:
    system (`bookinfo/`, `oteldemo/`, `sockshop/`, `teastore/`, `trainticket/`); each case tells you
    which single system's bundle applies. Skim each system's `README.md` / `BEHAVIOR.md` now, so you
    know where to look once you're assigned cases.
-6. **[`eligibility/instructions.md`](eligibility/instructions.md)** — a short, unpaid exercise that
-   confirms fit before the paid work begins: two practice cases
+6. **[`eligibility/instructions.md`](eligibility/instructions.md)** — a short exercise that confirms
+   fit before the rating work begins: two practice cases
    (`eligibility/SCREEN-1/`, `eligibility/SCREEN-2/`) labelled the same way, plus two spec-reading
    questions answered in `eligibility/spec-answers.yaml`. Return both practice ballots and the
    spec-answers sheet to your administrator — you will not see these two cases again.
@@ -71,9 +70,9 @@ Use ONLY the materials in this packet for every judgment: no web search, no othe
 outside tools, and no discussing cases with anyone (including other raters) until the study closes.
 """
 
-ELIG_INSTRUCTIONS = """## Eligibility exercise (about 20 minutes, unpaid — stated up front)
+ELIG_INSTRUCTIONS = """## Eligibility exercise (about 20 minutes)
 
-Before the paid work begins, this short exercise confirms the study is a good fit. It has two parts.
+Before the rating work begins, this short exercise confirms the study is a good fit. It has two parts.
 It is done once, on your own, using ONLY the materials in this packet ([`../03-rubric.md`](../03-rubric.md),
 [`../04-ballot.md`](../04-ballot.md), and the [`../docs-bundles/`](../docs-bundles/) reference sources).
 No web search, no other repositories, no discussing it with anyone.

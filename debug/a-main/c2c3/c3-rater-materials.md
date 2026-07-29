@@ -8,7 +8,8 @@ case-blind reader; 15–45 h each). This is the **longest-lead item** on the cri
 `REVIEW-RATER-2-adversarial`, `REVIEW-RATER-3-completeness` → `REVIEW-RATER-RECONCILIATION.md`). The
 whole C3 precision claim rests on §0, so this packet is REJECT-until-hardened: **no rater is contacted
 until the [SHIP] sections + §11 screen + §10 debrief + the `c2-freeze.md §6` amendments (below) are all
-in place.** Two items remain genuine USER decisions (compensation, IRB filing — flagged inline).
+in place.** Compensation is resolved: this is unpaid. One item remains a genuine USER decision (IRB
+filing — flagged inline).
 
 > **Rubric ↔ freeze relationship (was falsely "VERBATIM-identical"; R-review F7).** The §3 rubric is
 > **substantively identical** to `c2-freeze.md §3` **modulo the disclosed R6 strip** (the rater copy
@@ -58,7 +59,7 @@ machine-flagged, or names the stratum structure.** Concretely:
 ---
 
 ## §1 [SHIP] Rater-facing recruitment brief
-**What this is.** A paid, short-term labeling study on open-source microservice benchmarks. You will
+**What this is.** A short-term labeling study on open-source microservice benchmarks. You will
 review a **capped set of recorded system behaviors** and judge, for each, whether the behavior is a
 genuine correctness defect, an intentional/by-design behavior, or not decidable from the available
 documentation.
@@ -66,6 +67,16 @@ documentation.
 **Who we're looking for.** Software engineers with microservice literacy: comfortable reading
 OpenAPI/REST specs, synchronous REST + asynchronous messaging + eventual consistency, and reading
 application source (Java and Go). A short screening task (in `eligibility/`) confirms fit.
+
+**Why this matters / what you'll get out of it.** This is deliberate practice at a skill senior
+engineers use constantly and rarely get to practice in isolation: given a real multi-service codebase
+and its own spec, decide from evidence alone whether an observed behavior is a bug, a deliberate
+design choice, or genuinely undocumented — instead of guessing. You will work through durable-write
+semantics, async/eventually-consistent completion bounds, and partial-write atomicity across several
+different open-source microservice systems (a train-ticket booking platform, an e-commerce storefront,
+a checkout/shipping pipeline, and more) — the same systems widely used as reference benchmarks in
+distributed-systems and software-testing research. Your labels and rationales become part of an open
+research artifact that other researchers and engineers will build on.
 
 **The task, per case.** You are given (a) the system and its exact version, (b) the sequence of API
 requests performed, (c) the system's response(s), and (d) the resulting observed durable state. Using
@@ -81,34 +92,30 @@ that system. **Do not consult the upstream or live repository, web search, or an
 live code may differ from the pinned version each case is bound to, which would make labels
 irreproducible. The pinned bundle is the sole source of the norm.
 
-**Time + pay.** ~15–45 minutes per case. You will rate roughly **18 cases** (your administrator
-confirms the exact set, and may include a short warm-up set first; they will tell you the total). You
-are paid **`[USER DECISION U1 — RATE]`** on a **per-hour** basis for the estimated
-hours **regardless of the labels you produce** — there is no "right answer" we are steering toward, and
-compensation does not depend on which labels you record.
+**Time.** ~15–45 minutes per case. You will rate roughly **18 cases** (your administrator confirms
+the exact set, and may include a short warm-up set first; they will tell you the total). There is no
+"right answer" we are steering toward, and your standing in the study does not depend on which labels
+you record.
 
 **What you may consult, and only that:** the provided bundle. We are measuring your independent judgment
 from the bundle alone; do not consult tools, traces, other people, or the web.
 
 ---
 
-## §2 [SHIP] Consent + compensation statement
-> I understand this is a paid labeling study on open-source microservice systems, run within my academic
+## §2 [SHIP] Consent statement
+> I understand this is a labeling study on open-source microservice systems, run within my academic
 > group. I will label each case using only the provided version-pinned documentation, specification, and
 > source bundle for that system. **I attest that I am not a member of the group's microservice
 > software-testing tooling project, and that I have not seen or discussed that tool, its hypothesis,
 > or its results** (screening, §9/§11). I will not discuss the cases or my labels with any other rater,
 > or with anyone in the group, until notified that the study has closed.
 >
-> I understand my **compensation does not depend on which labels I produce**, and that some cases have
-> pre-known labels used only to check calibration (there is no single "correct" verdict I am steered
-> toward on the measurement cases). I am paid `[USER DECISION U1 — RATE]` for the estimated
-> `[USER DECISION U1 — HOURS]` hours.
+> I understand that some cases have pre-known labels used only to check calibration (there is no single
+> "correct" verdict I am steered toward on the measurement cases).
 >
 > **Participation is voluntary.** I may withdraw at any time without penalty and may request that my
 > labels to date be discarded; my participation, refusal, or withdrawal has **no effect on my academic
-> standing, grades, funding, advising, authorship, or letters**. `[If compensation is course credit: an
-> equivalent alternative assignment is available — U1.]`
+> standing, grades, funding, advising, authorship, or letters**.
 >
 > I understand the study's **full purpose will be explained to me at close** (a short debrief), and
 > that I may withdraw my labels after that debrief. I consent to my anonymized labels and rationales
@@ -314,7 +321,7 @@ S3-only κ < 0.4 (the ladder's bottom rung). Then, as pre-committed: (i) the C3 
 one register in the ABSTRACT; (ii) all label evidence is released for community re-adjudication; (iii)
 author-pair κ is reported. A fallback, not a plan — §7 recruitment starts now to avoid it.
 
-## §9 [SHIP] Eligibility screen (≤20 min, before the paid work — unpaid, stated up front)
+## §9 [SHIP] Eligibility screen (≤20 min, before the rating work)
 Two calibration-style cases with unambiguous ground truth (one clear genuine, one clear benign) + a
 2-question spec-reading check (given an OpenAPI snippet, identify the system-of-record service for a
 field; given a source method, state whether it persists). Pass = both cases + both check questions

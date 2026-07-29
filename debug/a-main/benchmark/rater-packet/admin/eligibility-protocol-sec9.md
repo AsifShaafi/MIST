@@ -1,4 +1,4 @@
-## §9 [SHIP] Eligibility screen (≤20 min, before the paid work — unpaid, stated up front)
+## §9 [SHIP] Eligibility screen (≤20 min, before the rating work)
 Two calibration-style cases with unambiguous ground truth (one clear genuine, one clear benign) + a
 2-question spec-reading check (given an OpenAPI snippet, identify the system-of-record service for a
 field; given a source method, state whether it persists). Pass = both cases + both check questions

@@ -1,6 +1,6 @@
-## Eligibility exercise (about 20 minutes, unpaid — stated up front)
+## Eligibility exercise (about 20 minutes)
 
-Before the paid work begins, this short exercise confirms the study is a good fit. It has two parts.
+Before the rating work begins, this short exercise confirms the study is a good fit. It has two parts.
 It is done once, on your own, using ONLY the materials in this packet ([`../03-rubric.md`](../03-rubric.md),
 [`../04-ballot.md`](../04-ballot.md), and the [`../docs-bundles/`](../docs-bundles/) reference sources).
 No web search, no other repositories, no discussing it with anyone.
